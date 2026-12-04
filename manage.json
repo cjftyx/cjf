@@ -259,6 +259,12 @@
       "category": "办公类",
       "name": "魔塔社区",
       "url": "https://www.modelscope.cn/"
+    },
+    {
+      "action": "add",
+      "category": "办公类",
+      "name": "skillhub",
+      "url": "https://skillhub.cn/"
     }
   ]
 }
