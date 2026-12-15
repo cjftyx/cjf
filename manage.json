@@ -265,6 +265,12 @@
       "category": "办公类",
       "name": "skillhub",
       "url": "https://skillhub.cn/"
+    },
+    {
+      "action": "add",
+      "category": "其他常用网站",
+      "name": "PDF编辑",
+      "url": "https://www.pdfgear.com"
     }
   ]
 }
